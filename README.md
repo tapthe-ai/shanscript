@@ -1,0 +1,2 @@
+# shanscript
+Symbolic AI 
